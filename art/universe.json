@@ -1,0 +1,13 @@
+{
+ "name": "Kanha02052002",
+ "number": 85252018,
+ "opened": "2021-06-02",
+ "newest": 374833543,
+ "marks": {
+  "Python": 1525981,
+  "OpenCV": 5009934,
+  "PyTorch": 21003710,
+  "Streamlit": 45109972,
+  "LangChain": 126733545
+ }
+}

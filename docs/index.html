@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kanha's stack, in orbit</title>
+<meta name="description" content="The tools Kanha Khantaal uses, circling a black hole. Drag one in, or fall through yourself.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="My stack, in orbit, by Kanha Khantaal">
+<meta property="og:description" content="The tools Kanha Khantaal uses, circling a black hole. Drag one in, or fall through yourself.">
+<meta property="og:url" content="https://kanha02052002.github.io/Kanha02052002/">
+<meta property="og:image" content="https://kanha02052002.github.io/Kanha02052002/cards/stack.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="A glowing black hole beside the words My stack, in orbit">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='5' stroke='%23ffb060' stroke-width='2'/><path stroke='%23ffb060' stroke-width='1.6' d='M0 8.6h16'/></svg>">
+<style>
+  :root { color-scheme: dark; --panel: #0b0e13e6; --ink: #f0f6fc; --soft: #a3abb5; --line: #ffffff2e; --link: #79b0ff; }
+  * { box-sizing: border-box; }
+  html, body { height: 100%; margin: 0; background: #000; overflow: hidden; }
+  body { color: var(--ink); font: 14px/1.5 Outfit, -apple-system, BlinkMacSystemFont, "Segoe UI", "Noto Sans", Helvetica, Arial, sans-serif; }
+  button { font: inherit; color: inherit; cursor: pointer; } a { color: var(--link); text-decoration: none; } a:hover { text-decoration: underline; }
+  :focus-visible { outline: 2px solid var(--link); outline-offset: 2px; }
+  #space, #fx { position: fixed; inset: 0; width: 100%; height: 100%; }
+  #sky { position: fixed; inset: 0; overflow: hidden; touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; } #sky.drag { cursor: grabbing; }
+  .tool { position: absolute; left: 0; top: 0; width: 44px; height: 44px; margin: -22px 0 0 -22px; padding: 0; border: 0; border-radius: 50%; background: radial-gradient(#05070bd9 45%, #05070b00 72%); touch-action: none; will-change: transform, opacity; }
+  .tool img { display: block; width: 36px; height: 36px; margin: 4px; pointer-events: none; } .tool b { display: grid; place-items: center; width: 36px; height: 36px; margin: 4px; border: 1.5px solid #7f90a8; border-radius: 9px; font-size: 16px; font-weight: 600; }
+  .tool span { position: absolute; left: 50%; top: 47px; transform: translateX(-50%); white-space: nowrap; font-size: 14px; text-shadow: 0 0 4px #000, 0 0 4px #000, 0 0 2px #000; pointer-events: none; }
+  .tool.on { box-shadow: 0 0 0 3px #ff9d4d; }
+  header { position: fixed; inset: 0 0 auto; padding: 16px 20px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: center; pointer-events: none; z-index: 2000; } header > * { pointer-events: auto; }
+  h1 { font-size: 16px; font-weight: 600; margin: 0; } header a { margin-left: auto; padding: 6px 0; }
+  input { font: inherit; color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 6px 10px; width: 160px; } input::placeholder { color: var(--soft); }
+  #groups { display: flex; gap: 6px; flex-wrap: wrap; } #groups button { background: none; border: 1px solid transparent; border-radius: 6px; padding: 5px 9px; color: var(--soft); } #groups button:hover { color: var(--ink); } #groups button[aria-pressed=true] { color: var(--ink); border-color: var(--line); background: var(--panel); }
+  #info { position: fixed; left: 20px; bottom: 20px; width: 290px; max-height: 42vh; overflow: auto; background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 14px 16px; z-index: 2000; }
+  #info h2 { font-size: 15px; margin: 0; } #info p { margin: 2px 0 0; color: var(--soft); } #info ul { list-style: none; margin: 8px 0 0; padding: 0; } #info li { padding: 2px 0; } #info .do { margin-top: 10px; flex: none; align-self: flex-start; } #info { display: flex; flex-direction: column; } #info ul { overflow: auto; min-height: 50px; } #info ul:empty { display: none; } .waiting :is(#sky, input, footer div) { visibility: hidden; } /* only the list scrolls, so the button is always there */
+  .do { color: var(--ink); background: var(--panel); border: 1px solid var(--line); border-radius: 6px; padding: 7px 14px; } .do:hover { border-color: #fff8; background: #1b2129; }
+  .main { background: var(--ink); color: #0b0e13; border-color: var(--ink); font-weight: 600; } .main:hover { background: #fff; }
+  footer { position: fixed; right: 20px; bottom: 20px; display: flex; flex-direction: column; align-items: flex-end; gap: 8px; pointer-events: none; z-index: 2000; } footer div { display: flex; gap: 8px; pointer-events: auto; }
+  #eaten { color: var(--soft); font-variant-numeric: tabular-nums; text-shadow: 0 0 5px #000; }
+  #veil { position: fixed; inset: 0; background: #000; opacity: 0; visibility: hidden; z-index: 3000; transition: opacity .5s, visibility 0s .5s; } #veil.shut { opacity: 1; visibility: visible; transition: opacity .5s; }
+  ::-webkit-scrollbar { width: 10px; height: 10px; } ::-webkit-scrollbar-track, ::-webkit-scrollbar-corner { background: transparent; } ::-webkit-scrollbar-thumb { background: #ffffff33; border: 3px solid transparent; border-radius: 5px; background-clip: padding-box; } ::-webkit-scrollbar-thumb:hover { background-color: #ff9d4d; }
+  @supports not selector(::-webkit-scrollbar) { * { scrollbar-width: thin; scrollbar-color: #ffffff40 transparent; } }
+  @media (max-width: 760px) {
+    header { padding: 12px; gap: 8px 12px; } input { order: 3; width: 100%; font-size: 16px; } #groups { order: 4; flex-wrap: nowrap; overflow-x: auto; width: 100%; } #groups button { white-space: nowrap; }
+    #info { left: 12px; right: 12px; bottom: 62px; width: auto; max-height: 24vh; padding: 10px 14px; } footer { left: 12px; right: 12px; bottom: 12px; align-items: stretch; } footer .do { flex: 1; } #eaten { display: none; }
+  }
+</style>
+<link rel="stylesheet" href="hover.css">
+</head>
+<body class="waiting">
+<canvas id="space" aria-hidden="true"></canvas>
+<canvas id="fx" aria-hidden="true"></canvas>
+<main id="sky"></main>
+<header>
+  <h1>Kanha's stack</h1>
+  <input id="find" list="names" placeholder="Find a tool" aria-label="Find a tool" autocomplete="off"><datalist id="names"></datalist>
+  <div id="groups" role="group" aria-label="Show one group"></div>
+  <a href="universe/">Universe</a><a href="game/" style="margin-left:0">Commit game</a><a href="https://github.com/Kanha02052002" style="margin-left:0">GitHub</a>
+</header>
+<section id="info" aria-live="polite"><h2>My stack, in orbit</h2><p>Lighting up the black hole. The first visit takes a few seconds.</p></section>
+<footer><span id="eaten"></span><div><button class="do" id="star">Throw a star in</button><button class="do main" id="fall">Fall in</button></div></footer>
+<div id="veil"></div>
+<script src="hole.js"></script>
+<script src="orbit.js"></script>
+</body>
+</html>

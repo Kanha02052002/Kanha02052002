@@ -1,0 +1,47 @@
+name: Add a visitor's star
+
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  star:
+    if: github.event.issue.title == 'Add my star'
+    concurrency: # one picture at a time; whoever is skipped here is picked up by the next run, which reads every open issue
+      group: art
+      cancel-in-progress: false
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    env:
+      GH_TOKEN: ${{ github.token }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install fonttools brotli # to put the letters into the pictures
+      - name: Add the star and draw
+        id: add
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues?state=open&direction=asc&per_page=100" > "$RUNNER_TEMP/issues.json"
+          echo "done=$(python art/visitors.py < "$RUNNER_TEMP/issues.json")" >> "$GITHUB_OUTPUT"
+          python art/draw.py
+      - name: Save the picture
+        run: |
+          git add art docs more
+          if git diff --cached --quiet; then echo "Nothing changed"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Add a visitor's star"
+          git push
+      - name: Say thanks
+        env:
+          DONE: ${{ steps.add.outputs.done }}
+        run: |
+          for n in $DONE; do
+            gh issue close "$n" --comment "Your star is in the galaxy. It can take a few minutes to show up on [my profile](https://github.com/$GITHUB_REPOSITORY_OWNER)."
+          done

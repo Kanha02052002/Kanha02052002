@@ -1,97 +1,13 @@
-<div align="center">
+<a href="https://kanha02052002.github.io/Kanha02052002/"><picture><source type="image/avif" srcset="art/banner.avif"><img src="art/banner.webp" width="100%" alt="Kanha Khantaal, AI and ML engineer. Beside the name, a black hole bends the light of its own glowing disk."></picture></a>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=1e40af&height=280&section=header&text=Kanha%20Khantaal&fontSize=80&animation=bouncing&fontAlignY=35&desc=AI%20/%20ML%20Engineer%20%7C%20Deep%20Learning%20Innovator&descAlignY=60" alt="Animated Header" />
+<a name="intro"><picture><source media="(max-width: 600px)" srcset="art/intro-small.svg"><img src="art/intro.svg" width="100%" alt="My goal is to build AI that understands how people move, small and fast enough for everyday devices. Today I work on gesture recognition and model optimization. Right now I'm learning MLOps, networking protocols and system design."></picture></a>
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=2563eb&center=true&vCenter=true&width=700&lines=Optimizing+ML+Models+for+Real-World+Impact;Architecting+Scalable+Data+Solutions;Exploring+Advanced+Computer+Vision;Competitive+Gamer+at+Night" alt="Typing SVG" />
-</a>
-<br/>
+<a href="https://1drv.ms/b/c/6c5e40a260c9a398/IQC6OYTLdab5QrH2vJRCavolAbw_ivyl0tTO12RAaZqe3GY?e=4tgpPP"><picture><source media="(max-width: 600px)" srcset="art/link-resume-small.svg"><img src="art/link-resume.svg" width="50%" align="top" alt="Resume, PDF"></picture></a><a href="mailto:kanhakhantaal@gmail.com"><picture><source media="(max-width: 600px)" srcset="art/link-email-small.svg"><img src="art/link-email.svg" width="50%" align="top" alt="Email kanhakhantaal@gmail.com"></picture></a><a href="https://www.linkedin.com/in/kanha-khantaal-829302258/"><picture><source media="(max-width: 600px)" srcset="art/link-linkedin-small.svg"><img src="art/link-linkedin.svg" width="20%" align="top" alt="My LinkedIn profile"></picture></a><a href="https://medium.com/@kanhakhantaal"><picture><source media="(max-width: 600px)" srcset="art/link-medium-small.svg"><img src="art/link-medium.svg" width="20%" align="top" alt="My articles on Medium"></picture></a><a href="https://dev.to/kanha_noxre"><picture><source media="(max-width: 600px)" srcset="art/link-dev-small.svg"><img src="art/link-dev.svg" width="20%" align="top" alt="My posts on DEV"></picture></a><a href="https://www.producthunt.com/@k_noxre"><picture><source media="(max-width: 600px)" srcset="art/link-producthunt-small.svg"><img src="art/link-producthunt.svg" width="20%" align="top" alt="My Product Hunt profile"></picture></a><a href="https://www.instagram.com/k2g_02/"><picture><source media="(max-width: 600px)" srcset="art/link-instagram-small.svg"><img src="art/link-instagram.svg" width="20%" align="top" alt="My Instagram, k2g_02"></picture></a>
 
-<p>
-  <img src="https://komarev.com/ghpvc/?username=kanha02052002&label=Profile%20views&color=4CAF50&style=for-the-badge" alt="kanha02052002" />
-  <!-- <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=kanha02052002&theme=juicyfresh&no-frame=true&no-bg=true&margin-w=4" alt="kanha02052002" />
-  </a> -->
-</p>
-</div>
+<a href="https://kanha02052002.github.io/Kanha02052002/"><picture><source media="(max-width: 600px)" srcset="art/do-head-stack-small.svg"><img src="art/do-head-stack.svg" width="100%" align="top" alt="Stack"></picture></a><a href="https://kanha02052002.github.io/Kanha02052002/"><img src="art/stack.svg" width="100%" align="top" alt="My stack, as logos in groups. "></a><a href="https://kanha02052002.github.io/Kanha02052002/"><picture><source media="(max-width: 600px)" srcset="art/do-fly-small.svg"><img src="art/do-fly.svg" width="100%" align="top" alt="Fly around it live. Spin the view, click a logo to see where I use it, or drag one into the hole."></picture></a><a href="more/stack.md"><picture><source media="(max-width: 600px)" srcset="art/do-list-small.svg"><img src="art/do-list.svg" width="100%" align="top" alt="See it tool by tool"></picture></a>
 
----
+<a href="https://kanha02052002.github.io/Kanha02052002/game/"><picture><source media="(max-width: 600px)" srcset="art/do-head-game-small.svg"><img src="art/do-head-game.svg" width="100%" align="top" alt="Commit game"></picture></a><a href="https://kanha02052002.github.io/Kanha02052002/game/"><img src="art/game.svg" width="100%" align="top" alt="A small spaceship flies under my commit calendar and clears it day by day"></a><a href="https://kanha02052002.github.io/Kanha02052002/game/"><picture><source media="(max-width: 600px)" srcset="art/do-play-small.svg"><img src="art/do-play.svg" width="100%" align="top" alt="Play it yourself. Each block is a day I committed, brighter for more commits. Empty weeks are left out."></picture></a>
 
-## 💻 Professional Focus
+<a href="https://github.com/Kanha02052002?tab=repositories"><picture><source media="(max-width: 600px)" srcset="art/do-head-stats-small.svg"><img src="art/do-head-stats.svg" width="100%" align="top" alt="Stats"></picture></a><a href="https://github.com/Kanha02052002?tab=repositories"><img src="art/stats.svg" width="100%" align="top" alt="Totals, commits by hour and by day, and repos by main language"></a>
 
-- 🔭 I’m currently focused on **Advanced Gesture Recognition** and **ML Model Optimization**.
-- 🌱 I’m currently expanding my knowledge in **MLOps, Networking Protocols,** and **System Design**.
-- 👨‍💻 My portfolio and projects: [**Portfolio**](https://kanha-portfolio.vercel.app/)
-- 📝 My articles: [**Medium Blog**](https://medium.com/@kanhakhantaal)
-- 📄 My experiences: [**Resume**](https://1drv.ms/b/c/6c5e40a260c9a398/IQC6OYTLdab5QrH2vJRCavolAbw_ivyl0tTO12RAaZqe3GY?e=4tgpPP)
-- 📧 How to reach me: **kanhakhantaal@gmail.com**
-
-<br/>
-
-### 🛠️ Core Tech Stack
-
-<div align="center">
-
-| **AI / Deep Learning** | **Web / Backend** | **Tools / Cloud** |
-|:---:|:---:|:---:|
-| <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv,scikitlearn,cassandra&theme=dark" /> | <img src="https://skillicons.dev/icons?i=react,flask,django,mysql,mongodb,sqlite,tailwind&theme=dark" /> | <img src="https://skillicons.dev/icons?i=azure,docker,git,linux,bash,figma,blender&theme=dark" /> |
-
-</div>
-
----
-
-## 🚀 GitHub Activity Dashboard
-<div align="center">
-
-<table>
-  <tr>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api?username=kanha02052002&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="Kanha's GitHub Stats" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kanha02052002&layout=compact&theme=dracula&hide_border=true&langs_count=8" alt="Top Languages" />
-    </td>
-  </tr>
-  <tr>
-    <!-- <td align="center">
-      <img src="https://github-readme-streak-stats.herokuapp.com/?user=kanha02052002&theme=blue-green&hide_border=true" alt="GitHub Streak" />
-    </td>
-    <td align="center">
-      <img src="https://github-readme-stats.vercel.app/api/wakatime?username=kanha02052002&theme=gotham&hide_border=true&layout=compact" alt="Wakatime Stats" />
-    </td> -->
-  </tr>
-</table>
-
-<br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=kanha02052002&theme=xcode&color=4C79B3" width="100%" alt="3D Activity Graph"/>
-
-<br/>
-
-<img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dracula" />
-</div>
-
-
-<!-- <div align="center">
-<p>In the gaming world, I go by **NoxRe** and enjoy competitive titles like Valorant and BGMI, along with cinematic story games like God of War and RDR2.</p>
-<br>
-<blockquote>
-  ⚡ Fun fact: AI might generate so much content that humans will need AI just to summarize what other AIs have written—basically, AI gossiping about AI! 🤖😂
-</blockquote>
-</div> -->
-
-<!-- <br/> -->
-
----
-
-### Connect with me:
-<p align="center">
-  <a href="https://linkedin.com/in/kanha-khantaal-829302258" target="blank"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://kaggle.com/kanhakhantaal" target="blank"><img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=Kaggle&logoColor=white" /></a>
-  <a href="https://medium.com/@kanhakhantaal" target="blank"><img src="https://img.shields.io/badge/Medium-12100E?style=for-the-badge&logo=medium&logoColor=white" /></a>
-  <a href="https://instagram.com/k2g_02" target="blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-</p>
-
-<div align="center">
-  <img src="https://github.com/kanha02052002/kanha02052002/blob/output/github-contribution-grid-snake.svg" alt="snake animation" />
-</div>
+<a href="https://kanha02052002.github.io/Kanha02052002/universe/"><picture><source media="(max-width: 600px)" srcset="art/do-head-galaxy-small.svg"><img src="art/do-head-galaxy.svg" width="100%" align="top" alt="Where I am in the GitHub universe"></picture></a><a href="https://kanha02052002.github.io/Kanha02052002/universe/"><img src="art/galaxy.svg" width="100%" align="top" alt="All of GitHub as a spiral galaxy. The view flies in to my star, where my commits circle in yearly rings, and back out."></a><a href="https://kanha02052002.github.io/Kanha02052002/universe/"><picture><source media="(max-width: 600px)" srcset="art/do-about-small.svg"><img src="art/do-about.svg" width="100%" align="top" alt="GitHub numbers accounts in the order they are opened. The first ones are in the middle, the newest are at the rim, and I'm number 85,252,018."></picture></a><a href="https://kanha02052002.github.io/Kanha02052002/universe/"><picture><source media="(max-width: 600px)" srcset="art/do-inside-small.svg"><img src="art/do-inside.svg" width="50%" align="top" alt="Go inside. From GitHub to my system, to a project, down to its files."></picture></a><a href="https://kanha02052002.github.io/Kanha02052002/universe/#tour"><picture><source media="(max-width: 600px)" srcset="art/do-tour-small.svg"><img src="art/do-tour.svg" width="50%" align="top" alt="Take the tour. Five projects in about a minute, one after another."></picture></a><a href="more/projects.md"><picture><source media="(max-width: 600px)" srcset="art/do-system-small.svg"><img src="art/do-system.svg" width="100%" align="top" alt="Open my system. All my projects, year by year"></picture></a><a href="https://github.com/Kanha02052002/Kanha02052002/issues/new?title=Add+my+star&body=Just+press+the+green+button.+Your+star+shows+up+on+my+profile+a+few+minutes+later."><picture><source media="(max-width: 600px)" srcset="art/do-star-small.svg"><img src="art/do-star.svg" width="100%" align="top" alt="Add your own star. Press the green button on the next page. A few minutes later, you're here at your real place."></picture></a>

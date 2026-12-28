@@ -1,0 +1,348 @@
+{
+ "repos": 59,
+ "commits": 399,
+ "days": 73,
+ "best_day": [
+  "2025-05-21",
+  86
+ ],
+ "dates": {
+  "2023-09-30": 4,
+  "2023-10-01": 2,
+  "2023-12-18": 1,
+  "2023-12-19": 5,
+  "2024-01-27": 10,
+  "2024-01-29": 9,
+  "2024-02-02": 1,
+  "2024-03-10": 2,
+  "2024-03-26": 2,
+  "2024-04-12": 2,
+  "2024-04-13": 3,
+  "2024-04-14": 1,
+  "2024-04-15": 2,
+  "2024-04-19": 2,
+  "2024-05-06": 1,
+  "2024-05-17": 4,
+  "2024-06-16": 1,
+  "2024-08-02": 2,
+  "2024-08-04": 2,
+  "2024-08-17": 3,
+  "2024-08-20": 1,
+  "2024-09-15": 4,
+  "2024-09-18": 2,
+  "2024-12-07": 4,
+  "2024-12-10": 1,
+  "2025-01-09": 2,
+  "2025-01-16": 3,
+  "2025-01-23": 3,
+  "2025-02-07": 4,
+  "2025-02-08": 7,
+  "2025-04-05": 15,
+  "2025-04-06": 1,
+  "2025-04-15": 2,
+  "2025-04-16": 2,
+  "2025-04-17": 11,
+  "2025-05-03": 2,
+  "2025-05-06": 1,
+  "2025-05-11": 1,
+  "2025-05-12": 1,
+  "2025-05-21": 86,
+  "2025-05-22": 2,
+  "2025-05-23": 14,
+  "2025-05-24": 23,
+  "2025-05-26": 34,
+  "2025-06-06": 2,
+  "2025-06-08": 2,
+  "2025-06-13": 1,
+  "2025-06-14": 9,
+  "2025-06-17": 1,
+  "2025-09-13": 2,
+  "2025-09-14": 3,
+  "2025-09-17": 5,
+  "2025-09-26": 3,
+  "2025-10-31": 3,
+  "2025-11-03": 6,
+  "2025-11-06": 2,
+  "2025-11-07": 3,
+  "2025-11-09": 9,
+  "2025-11-11": 1,
+  "2025-11-12": 2,
+  "2025-11-21": 4,
+  "2025-11-22": 13,
+  "2025-11-23": 6,
+  "2025-11-25": 1,
+  "2025-12-10": 1,
+  "2025-12-11": 4,
+  "2025-12-12": 8,
+  "2025-12-14": 3,
+  "2025-12-24": 1,
+  "2026-11-01": 3,
+  "2026-12-23": 1,
+  "2026-12-25": 12,
+  "2026-12-28": 3
+ },
+ "hours": [
+  21,
+  17,
+  21,
+  8,
+  6,
+  1,
+  0,
+  0,
+  2,
+  7,
+  3,
+  9,
+  45,
+  20,
+  24,
+  20,
+  20,
+  28,
+  13,
+  13,
+  45,
+  14,
+  15,
+  47
+ ],
+ "weekdays": [
+  57,
+  15,
+  100,
+  27,
+  65,
+  95,
+  40
+ ],
+ "years": {
+  "2023": 12,
+  "2024": 59,
+  "2025": 309,
+  "2026": 19
+ },
+ "languages": {
+  "Python": 21,
+  "Jupyter Notebook": 8,
+  "HTML": 7,
+  "JavaScript": 5,
+  "Rust": 1,
+  "CSS": 1,
+  "TypeScript": 1
+ },
+ "tools": {
+  "BTM": [
+   "Django",
+   "Python"
+  ],
+  "Prototype-1": [
+   "Docker",
+   "FAISS",
+   "FastAPI",
+   "MongoDB",
+   "NumPy",
+   "PyTorch",
+   "Python",
+   "Streamlit",
+   "Transformers",
+   "pandas",
+   "scikit-learn"
+  ],
+  "OceanAI-QA-Agent": [
+   "Docker",
+   "FastAPI",
+   "LangChain",
+   "Python",
+   "Streamlit",
+   "Transformers",
+   "pandas"
+  ],
+  "Tredence-Assignment": [
+   "Docker",
+   "FastAPI",
+   "Python"
+  ],
+  "InTone": [
+   "Docker",
+   "FastAPI",
+   "Python",
+   "Streamlit",
+   "spaCy"
+  ],
+  "MERag": [
+   "Flask",
+   "LangChain",
+   "Python"
+  ],
+  "Event-generator": [
+   "Flask",
+   "Python"
+  ],
+  "Krep": [
+   "Flask",
+   "Python"
+  ],
+  "rev-CB": [
+   "Flask",
+   "Python"
+  ],
+  "MM-RAG-Flask": [
+   "Flask",
+   "Python",
+   "Transformers"
+  ],
+  "K-Mailer": [
+   "Flask",
+   "Python",
+   "pandas"
+  ],
+  "PDF-RAG": [
+   "LangChain",
+   "Python"
+  ],
+  "Chat-With-WebPage": [
+   "LangChain",
+   "Python",
+   "Streamlit"
+  ],
+  "MM-Parallel-RAG": [
+   "LangChain",
+   "Python",
+   "Streamlit"
+  ],
+  "R-C-Chatbot": [
+   "LangChain",
+   "Python",
+   "Streamlit"
+  ],
+  "AI_Research_Work": [
+   "MediaPipe",
+   "NumPy",
+   "OpenCV",
+   "Python"
+  ],
+  "Material-Redundancy-Model": [
+   "NLTK",
+   "NumPy",
+   "PyTorch",
+   "Python",
+   "Transformers",
+   "pandas",
+   "scikit-learn"
+  ],
+  "S8-Capstone": [
+   "NLTK",
+   "NumPy",
+   "PyTorch",
+   "Python",
+   "Transformers",
+   "pandas",
+   "scikit-learn"
+  ],
+  "CTC-v2": [
+   "NumPy",
+   "OpenCV",
+   "Python",
+   "YOLO"
+  ],
+  "DS-Notebooks": [
+   "NumPy",
+   "PyTorch",
+   "Python",
+   "Transformers",
+   "pandas",
+   "scikit-learn"
+  ],
+  "NLP-TRES-AI": [
+   "NumPy",
+   "PyTorch",
+   "Python",
+   "Transformers",
+   "scikit-learn",
+   "spaCy"
+  ],
+  "Language-Detector": [
+   "NumPy",
+   "Python",
+   "Streamlit",
+   "pandas",
+   "scikit-learn"
+  ],
+  "Neural-Network-Models": [
+   "NumPy",
+   "Python",
+   "TensorFlow",
+   "pandas",
+   "scikit-learn"
+  ],
+  "ASCII-VP": [
+   "OpenCV",
+   "Python"
+  ],
+  "DSA-Mal-GD": [
+   "Python"
+  ],
+  "IRL": [
+   "Python"
+  ],
+  "Jev-building-scratch": [
+   "Python"
+  ],
+  "graph-automator": [
+   "Python"
+  ],
+  "DeepDive": [
+   "Python",
+   "Rust",
+   "Tkinter"
+  ],
+  "NeX-Bot": [
+   "Python",
+   "Streamlit"
+  ],
+  "streamlit-repo": [
+   "Python",
+   "Streamlit"
+  ],
+  "MM_RAG_V2": [
+   "Python",
+   "Streamlit",
+   "Transformers"
+  ],
+  "AOA": [
+   "Python",
+   "Tkinter"
+  ],
+  "GUIdown": [
+   "Python",
+   "Tkinter"
+  ],
+  "OPN": [
+   "Python",
+   "Tkinter"
+  ],
+  "ML-Training": [
+   "Python",
+   "pandas",
+   "scikit-learn"
+  ],
+  "Noti": [
+   "React"
+  ],
+  "React-Minor-Projects": [
+   "React"
+  ],
+  "SpeediFy": [
+   "React"
+  ],
+  "currencyConverter_1": [
+   "React"
+  ],
+  "StudyDash": [
+   "React",
+   "Tailwind",
+   "Three.js"
+  ]
+ }
+}

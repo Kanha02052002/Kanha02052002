@@ -1,0 +1,44 @@
+@font-face { font-family: Outfit; src: url(fonts/outfit.woff2) format("woff2"); font-weight: 400 600; font-display: swap; } /* from Google Fonts, licence beside it */
+
+/* What things do under the mouse, the same on all three pages. Touch screens have no hover, so they skip all of it. */
+@property --turn { syntax: "<angle>"; inherits: false; initial-value: 0deg; }
+
+@media (hover: hover) {
+  /* buttons: a light runs round the edge, like the ones on my profile */
+  button.do, .mini:not(:disabled), #do > *, #card button, header button#mute, #jump { position: relative; transition: transform .2s cubic-bezier(.2, .8, .3, 1.3), background-color .2s, border-color .2s; }
+  :is(button.do, .mini:not(:disabled), #do > *, #card button, header button#mute, #jump)::before { content: ""; position: absolute; inset: -1px; border-radius: 6px; padding: 1.5px; pointer-events: none; opacity: 0; transition: opacity .2s; background: conic-gradient(from var(--turn), #ff9d4d00 0 62%, #ff9d4d 88%, #ffd9b0 97%, #ff9d4d00); -webkit-mask: linear-gradient(#000 0 0) content-box, linear-gradient(#000 0 0); -webkit-mask-composite: xor; mask: linear-gradient(#000 0 0) content-box exclude, linear-gradient(#000 0 0); }
+  :is(button.do, .mini:not(:disabled), #do > *, #card button, header button#mute, #jump):hover::before { opacity: 1; animation: lap 1.8s linear infinite; }
+  :is(button.do, .mini:not(:disabled), #do > *, #card button):hover { transform: translateY(-2px); }
+  :is(button.do, .mini:not(:disabled), #do > *, #card button):active { transform: translateY(0) scale(.97); transition-duration: .06s; }
+  .main:is(button, a) { transition: transform .2s cubic-bezier(.2, .8, .3, 1.3), box-shadow .3s; } .main:is(button, a):hover { box-shadow: 0 5px 26px #ff9d4d80; } /* white ones glow instead */
+  @keyframes lap { to { --turn: 360deg; } }
+
+  /* arrows lean the way they go */
+  .mini svg { transition: transform .2s; } #next:hover svg { transform: translateX(3px); } #prev:not(:disabled):hover svg { transform: translateX(-3px); } #play:hover svg, #hold:hover svg { transform: scale(1.2); } #jump:hover svg { transform: translateY(2px); } #jump[aria-expanded=true]:hover svg { transform: rotate(180deg); }
+
+  /* links: the line draws itself from the left */
+  a:not(.body, #do > *) { background: linear-gradient(currentColor 0 0) 0 100% / 0 1.5px no-repeat; transition: background-size .28s ease-out, color .2s; } a:not(.body, #do > *):hover { text-decoration: none; background-size: 100% 1.5px; color: #a9ccff; }
+
+  /* small text buttons */
+  #groups button, #way button { transition: color .2s, background-color .2s; } #groups button:hover, #way button:hover { color: #ffb878; background-color: #ff9d4d1c; }
+
+  /* logos round the black hole: a ring closes in and the logo tips forward */
+  .tool::before { content: ""; position: absolute; inset: -5px; border-radius: 50%; border: 1.5px solid #ff9d4d; box-shadow: 0 0 18px #ff9d4d66, inset 0 0 12px #ff9d4d33; opacity: 0; transform: scale(1.7); transition: opacity .25s, transform .4s cubic-bezier(.2, .9, .3, 1.2); pointer-events: none; } .tool:hover::before { opacity: 1; transform: none; }
+  .tool :is(img, b) { transition: transform .4s cubic-bezier(.2, .8, .3, 1.6); } .tool:hover :is(img, b) { transform: rotate(-8deg) scale(1.08); } .tool.on::before { display: none; }
+
+  /* stars, planets and moons: the ring closes in, and something small starts to circle */
+  .body i { opacity: 0; transform: scale(1.8); transition: opacity .2s, transform .35s cubic-bezier(.2, .9, .3, 1.2); } .body:hover i, .body:focus-visible i { opacity: 1; transform: none; }
+  .body i::after { content: ""; position: absolute; left: 50%; top: 50%; width: 7px; height: 7px; margin: -3.5px; border-radius: 50%; background: #ff9d4d; box-shadow: 0 0 8px #ff9d4d; transform: rotate(0deg) translateX(var(--r)); } .body:hover i::after, .body:focus-visible i::after { animation: circle 1.6s linear infinite; } @keyframes circle { to { transform: rotate(360deg) translateX(var(--r)); } }
+
+  /* the project list */
+  #list li { transition: background-color .15s, padding-left .2s; } #list li.on { padding-left: 14px; } #list li s { transition: transform .2s, box-shadow .2s; } #list li.on s { transform: scale(1.35); box-shadow: 0 0 9px currentColor; }
+
+  /* the time slider's handle */
+  #slide::-webkit-slider-thumb { transition: transform .2s, box-shadow .2s; } #slide:hover::-webkit-slider-thumb { transform: scale(1.25); box-shadow: 0 0 0 6px #ff9d4d30; } #slide::-moz-range-thumb { transition: transform .2s, box-shadow .2s; } #slide:hover::-moz-range-thumb { transform: scale(1.25); box-shadow: 0 0 0 6px #ff9d4d30; }
+}
+
+/* less motion asked for: the colours still answer, nothing moves */
+@media (hover: hover) and (prefers-reduced-motion: reduce) {
+  :is(button, a, .tool, .body, li), :is(button, a, .tool, .body, li) *, :is(button, .tool, .body)::before, .body i::after { animation: none !important; transition: none !important; }
+  :is(button.do, .mini, #do > *, #card button):hover, .mini:hover svg, .tool:hover :is(img, b) { transform: none !important; }
+}
